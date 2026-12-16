@@ -1,0 +1,14 @@
+body{
+    display:flex;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.calcbody{
+    display: flex;
+    height: 200px;
+    width: 100px;
+    border: 3px darkblue;
+    justify-content: center;
+}
