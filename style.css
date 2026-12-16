@@ -1,14 +1,41 @@
 body{
     display:flex;
-    align-content: center;
+    align-items: center;
     justify-content: center;
-    flex-wrap: wrap;
+    min-height: 100vh;
 }
 
 .calcbody{
     display: flex;
-    height: 200px;
-    width: 100px;
-    border: 3px darkblue;
-    justify-content: center;
+    height: 400px;
+    width: 300px;
+    border: 6px solid darkblue;
+    flex-wrap: wrap;
+    border-radius: 3mm;
+    background-color: black;
 }
+
+.screen{
+    height: 75px;
+    width: 300px;
+    background-color: lightgreen;
+    box-sizing: border-box;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items:stretch;
+}
+
+.row{
+    display: flex;
+    gap:8px;
+    width: 100%;
+    flex:1;
+    height: 48px;
+}
+
+
+
